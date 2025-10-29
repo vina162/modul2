@@ -1,16 +1,30 @@
-# flutter_praktikum_2
 
-A new Flutter project.
+ 🎨 Flutter Project - Row and Column Layout
 
-## Getting Started
+A simple Flutter app demonstrating how to arrange widgets using *Row* and *Column*.  
+This project focuses on layout composition and widget alignment in Flutter.
 
-This project is a starting point for a Flutter application.
+## 🧩 Preview
+The app shows:
+- Two rows of colorful boxes (`KotakWarna`), each containing an icon and label.
+- Colors displayed: *Blue*, *Green*, *Orange*, and *Purple*.
+- Each box has a ❤️ icon and its corresponding label beneath it.
 
-A few resources to get you started if this is your first Flutter project:
+## 💡 Result
+When you run the app, you’ll see a centered layout like this:
+```
+-----------------------------
+|      Row and Column       |
+|                           |
+|   [Biru]   [Hijau]        |
+|   [Oranye] [Ungu]         |
+-----------------------------
+```
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+## 🛠️ Tech Used
+- *lutter SDK*
+- *Dart Language*
+- *Material Design Widgets*
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+✨ *A clean and colorful example of layouting with Row & Column in Flutter!*
+````
